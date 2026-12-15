@@ -1,0 +1,6 @@
+flask
+werkzeug
+flask
+werkzeug
+gunicorn
+psycopg[binary]
