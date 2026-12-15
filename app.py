@@ -2,7 +2,7 @@ from flask import Flask, request, redirect, session, render_template_string
 from database import create_database, register_user, login_user, get_users_count
 
 app = Flask(__name__)
-app.secret_key = "CHANGE_THIS_TO_A_LONG_RANDOM_SECRET_KEY"
+app.secret_key = "6a36eeae44122f9e63b64afd78c85cee"
 
 create_database()
 
